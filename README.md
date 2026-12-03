@@ -56,7 +56,7 @@ The application was structured using multiple classes, each responsible for spec
 
 The UML diagram illustrates the system structure, classes, attributes, and relationships between the different components.
 
-![Library Management System UML Diagram](diagrams/UML_Diagram.png)
+![Library Management System UML Diagram](UML_Diagram.png)
 
 ## Testing
 
